@@ -10,10 +10,20 @@
 \usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{titlesec}
 
 \hypersetup{hidelinks}
 
 \definecolor{bleu}{RGB}{30,60,100}
+\titleformat{\chapter}
+{\normalfont\huge\bfseries\color{bleu}}
+{\chaptertitlename\ \thechapter}{1em}{}
+
+\titleformat{\section}
+{\normalfont\Large\bfseries\color{bleu}}
+{\thesection}{1em}{}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -32,8 +42,11 @@
 \begin{document}
 	
 	\begin{titlepage}
+		\singlespacing
 		\begin{center}
+			\includegraphics[width=0.65\textwidth]{logo.png}
 			
+			\vspace{0.5cm}
 			{\Large\textbf{L’École Nationale des Technologies Avancées (ENTA)}}\\[0.3cm]
 			
 			{\large UNIVERSITE IBN ZOHR}\\[0.3cm]
@@ -42,11 +55,11 @@
 			
 			{\large Module:OUTILS NUMERIQUES, PROGRAMMATION COLLABORATIVE ET CULTURE DIGITALE}
 			
-			\vspace{2cm}
+			\vspace{0,7cm}
 			
 			{\Large\textbf{Rapport de projet}}
 			
-			\vspace{0.8cm}
+			\vspace{0.4cm}
 			
 			\rule{\textwidth}{1pt}
 			
@@ -64,7 +77,7 @@
 			
 			{\large Sujet 13}
 			
-			\vspace{1.5cm}
+			\vspace{0.5cm}
 			
 			{\large\textbf{Réalisé par :}}\\[0.3cm]
 			
@@ -73,7 +86,7 @@
 			EL FARJI MOHAMED\\
 			YASSER YASSINE\\
 			
-			\vspace{1cm}
+			\vspace{0,5cm}
 			
 			{\large\textbf{Encadré par :}}\\[0.3cm]
 			
@@ -102,7 +115,53 @@
 	
 	\chapter*{Introduction générale}
 	\addcontentsline{toc}{chapter}{Introduction générale}
+	Aujourd'hui, Internet occupe une place importante
+	dans notre vie quotidienne. Nous utilisons les
+	réseaux sociaux, les moteurs de recherche et les
+	différentes plateformes numériques pour communiquer,
+	étudier et partager des informations.
 	
+	Chaque activité réalisée sur Internet laisse
+	des traces numériques. Ces traces participent
+	à la construction de notre identité numérique
+	et influencent notre réputation en ligne.
+	
+	Cependant, l'utilisation d'Internet présente
+	également des risques, comme l'usurpation
+	d'identité, le piratage des comptes et la
+	divulgation des données personnelles.
+	
+	La problématique de notre travail est donc
+	la suivante :
+	
+	\begin{center}
+		\textbf{Comment gérer son identité numérique,
+			protéger ses données personnelles et maîtriser
+			son e-réputation ?}
+	\end{center}
+	
+	Pour répondre à cette question, notre rapport
+	est organisé en quatre chapitres :
+	
+	\begin{itemize}
+		\item Le premier chapitre présente
+		l'identité et l'empreinte numériques.
+		
+		\item Le deuxième chapitre explique
+		la gestion de l'e-réputation.
+		
+		\item Le troisième chapitre présente
+		les risques numériques et les moyens
+		de prévention.
+		
+		\item Le quatrième chapitre est consacré
+		à un audit de sa propre identité numérique.
+	\end{itemize}
+	
+	L'objectif de ce travail est de comprendre
+	l'importance de l'identité numérique et
+	d'adopter de bonnes pratiques pour utiliser
+	Internet de manière responsable et sécurisée.
 	\input{chapitre1}
 	\input{chapitre2}
 	\input{chapitre3}
@@ -110,5 +169,70 @@
 	
 	\chapter*{Conclusion générale}
 	\addcontentsline{toc}{chapter}{Conclusion générale}
+	Au cours de ce travail, nous avons étudié
+	l'identité numérique, l'empreinte numérique
+	et la gestion de l'e-réputation.
 	
+	Nous avons compris que chaque activité sur
+	Internet peut laisser des traces et influencer
+	l'image d'une personne auprès des autres.
+	
+	Nous avons également présenté les principaux
+	risques numériques, comme l'usurpation d'identité,
+	le piratage des comptes et la divulgation des
+	données personnelles, ainsi que les moyens
+	de prévention.
+	
+	L'étude de l'audit de l'identité numérique
+	nous a permis de comprendre comment identifier
+	les risques et choisir des mesures correctives
+	adaptées.
+	
+	Pour conclure, une bonne gestion de l'identité
+	numérique repose sur la protection des données
+	personnelles, la surveillance de son image
+	en ligne et un comportement responsable
+	sur Internet.
+	
+\clearpage
+\begin{thebibliography}{99}
+	
+	\bibitem{georges}
+	Georges, F. (2009).
+	Représentation de soi et identité numérique.
+	Réseaux, n°154, pp. 165--193.
+	
+	\bibitem{cnil}
+	CNIL.
+	Identité numérique, cookies et protection
+	des données personnelles.
+	\url{https://www.cnil.fr}
+	
+	\bibitem{canada}
+	Centre canadien pour la cybersécurité.
+	Empreinte numérique.
+	\url{https://www.cyber.gc.ca}
+	
+	\bibitem{google}
+	Google.
+	Aide Recherche Google : créer une alerte.
+	\url{https://support.google.com/websearch}
+	
+	\bibitem{francenum}
+	France Num.
+	Gestion de la réputation sur Internet.
+	\url{https://www.francenum.gouv.fr}
+	
+	\bibitem{cyber}
+	Cybermalveillance.gouv.fr.
+	Risques numériques et moyens de prévention.
+	\url{https://www.cybermalveillance.gouv.fr}
+	
+	\bibitem{cndp}
+	CNDP.
+	Loi 09-08 relative à la protection
+	des données à caractère personnel.
+	\url{https://www.cndp.ma}
+	
+\end{thebibliography}
 \end{document}
