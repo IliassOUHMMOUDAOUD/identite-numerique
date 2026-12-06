@@ -8,7 +8,21 @@
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{setspace}
 \usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
 
+\hypersetup{hidelinks}
+
+\definecolor{bleu}{RGB}{30,60,100}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{Identité numérique}
+\fancyhead[R]{Groupe 13}
+\fancyfoot[C]{\thepage}
+
+\setlength{\headheight}{15pt}
 \onehalfspacing
 
 \title{L'identité numérique et la gestion de l'e-réputation}
@@ -17,8 +31,74 @@
 
 \begin{document}
 	
-	\maketitle
-	\tableofcontents
+	\begin{titlepage}
+		\begin{center}
+			
+			{\Large\textbf{L’École Nationale des Technologies Avancées (ENTA)}}\\[0.3cm]
+			
+			{\large UNIVERSITE IBN ZOHR}\\[0.3cm]
+			
+			{\large Filière :APCI}\\[0.3cm]
+			
+			{\large Module:OUTILS NUMERIQUES, PROGRAMMATION COLLABORATIVE ET CULTURE DIGITALE}
+			
+			\vspace{2cm}
+			
+			{\Large\textbf{Rapport de projet}}
+			
+			\vspace{0.8cm}
+			
+			\rule{\textwidth}{1pt}
+			
+			\vspace{0.5cm}
+			
+			{\Huge\color{bleu}\textbf{L'identité numérique}}
+			
+			{\Huge\color{bleu}\textbf{et la gestion de l'e-réputation}}
+			
+			\vspace{0.5cm}
+			
+			\rule{\textwidth}{1pt}
+			
+			\vspace{0.5cm}
+			
+			{\large Sujet 13}
+			
+			\vspace{1.5cm}
+			
+			{\large\textbf{Réalisé par :}}\\[0.3cm]
+			
+			OUHMMOU-DAOUD ILIASS\\
+			OUHEMMI AMAR\\
+			EL FARJI MOHAMED\\
+			YASSER YASSINE\\
+			
+			\vspace{1cm}
+			
+			{\large\textbf{Encadré par :}}\\[0.3cm]
+			
+			Pr.JIBOUNI AYOUB
+			
+			\vfill
+			
+			{\large\textbf{Année universitaire 2026--2027}}
+			
+		\end{center}
+	\end{titlepage}
+	\begin{singlespace}
+		\small
+		\tableofcontents
+	\end{singlespace}
+	
+	\clearpage
+	
+	\listoffigures
+	
+	\clearpage
+	
+	\listoftables
+	
+	\clearpage
 	
 	\chapter*{Introduction générale}
 	\addcontentsline{toc}{chapter}{Introduction générale}
