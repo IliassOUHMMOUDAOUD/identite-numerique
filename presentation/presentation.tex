@@ -1,22 +1,105 @@
-
 \documentclass[aspectratio=169]{beamer}
+
+\usetheme{berkeley}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 \usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{hyperref}
 
-\usetheme{Madrid}
+\graphicspath{{../rapport/}{../rapport/images/}}
 
-\title{L'identité numérique et la gestion de l'e-réputation}
-\author{Groupe 13}
-\date{Année universitaire 2026-2027}
+\definecolor{bleu}{RGB}{30,60,100}
+\setbeamercolor{structure}{fg=bleu}
+
+\setbeamertemplate{navigation symbols}{}
+
+\title[Identité numérique]
+{L'identité numérique et la gestion de l'e-réputation}
+
+\author[Groupe 13]{
+	OUHMMOU-DAOUD ILIASS\\
+	OUHEMMI AMAR\\
+	EL FARJI MOHAMED\\
+	YASSER YASSINE
+}
+
+\institute[ENTA Dakhla]{
+	École Nationale des Technologies Avancées\\
+	Université Ibn Zohr\\
+	Encadré par : Pr. JIBOUNI AYOUB
+}
+
+\date{Année universitaire 2026--2027}
+
+\titlegraphic{
+	\includegraphics[width=0.45cm\textwidth]{logo.png}
+}
 
 \begin{document}
 	
-	\begin{frame}
-		\titlepage
-	\end{frame}
+\begin{frame}[plain,t]
+	
+	\centering
+	
+	\includegraphics[
+	width=0.8\textwidth,
+	height=1.6cm,
+	keepaspectratio,
+	trim=0 0 0 100bp,
+	clip
+	]{../rapport/logo.png}
+	
+	\vspace{0.1cm}
+	
+	{\small Université Ibn Zohr -- ENTA Dakhla}\\
+	{\small Filière : APCI}\\
+	{\scriptsize Module : Outils numériques, programmation
+		collaborative et culture digitale}
+	
+	\vspace{0.2cm}
+	
+	\begin{beamercolorbox}[center,sep=5pt]{palette primary}
+		\large\textbf{L'identité numérique}\\
+		\large\textbf{et la gestion de l'e-réputation}
+	\end{beamercolorbox}
+	
+	\vspace{0.15cm}
+	
+	{\small Sujet 13}
+	
+	\vspace{0.2cm}
+	
+	\begin{columns}[T,onlytextwidth]
+		
+		\begin{column}{0.55\textwidth}
+			\small
+			\textbf{\color{bleu} Préparé par :}\\[0.1cm]
+			OUHMMOU-DAOUD ILIASS\\
+			OUHEMMI AMAR\\
+			EL FARJI MOHAMED\\
+			YASSER YASSINE
+		\end{column}
+		
+		\begin{column}{0.40\textwidth}
+			\small
+			\textbf{\color{bleu} Encadré par :}\\[0.1cm]
+			Pr. JIBOUNI AYOUB
+		\end{column}
+		
+	\end{columns}
+	
+	\vfill
+	
+	\hrule
+	
+	\vspace{0.1cm}
+	
+	{\scriptsize Année universitaire 2026--2027}
+	
+\end{frame}
 	
 	\begin{frame}{Plan}
 		\tableofcontents
@@ -28,6 +111,19 @@
 	\input{chapitre4}
 	
 	\begin{frame}{Conclusion générale}
+		
+		\begin{itemize}
+			\item Maîtriser son identité numérique.
+			\item Protéger ses données personnelles.
+			\item Surveiller son e-réputation.
+			\item Adopter un comportement responsable.
+		\end{itemize}
+		
+	\end{frame}
+	
+	\begin{frame}
+		\centering
+		\Huge Merci pour votre attention
 	\end{frame}
 	
 \end{document}
